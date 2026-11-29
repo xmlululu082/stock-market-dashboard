@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T06:58:03.168254+00:00",
+  "updatedAt": "2026-11-29T06:25:33.450950+00:00",
   "marketPulse": [
     {
       "label": "自动行情",
@@ -122,7 +122,7 @@
       "price": 26.49,
       "changePercent": -0.08,
       "marketCap": 31359629312,
-      "pe": 12.97,
+      "pe": 12.95,
       "eps": -2.93,
       "dividendYield": 6.04,
       "fiftyTwoWeekHigh": 28.09,
@@ -134,8 +134,8 @@
       "price": 150.49,
       "changePercent": 0.8,
       "marketCap": 3633882071040,
-      "pe": 16.16,
-      "eps": 9.31,
+      "pe": 16.04,
+      "eps": 9.38,
       "dividendYield": 0.66,
       "fiftyTwoWeekHigh": 243.37,
       "fiftyTwoWeekLow": 124.5
@@ -158,8 +158,8 @@
       "price": 322.96,
       "changePercent": 1.96,
       "marketCap": 857655672832,
-      "pe": 13.55,
-      "eps": 23.84,
+      "pe": 13.29,
+      "eps": 24.31,
       "dividendYield": 2.04,
       "fiftyTwoWeekHigh": 366.5,
       "fiftyTwoWeekLow": 279.1
@@ -182,8 +182,8 @@
       "price": 202.9,
       "changePercent": 4.86,
       "marketCap": 261035294720,
-      "pe": 93.94,
-      "eps": 2.16,
+      "pe": 89.78,
+      "eps": 2.26,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 255.95,
       "fiftyTwoWeekLow": 129.01
@@ -206,8 +206,8 @@
       "price": 91.19,
       "changePercent": 2.76,
       "marketCap": 39716253696,
-      "pe": 102.46,
-      "eps": 0.89,
+      "pe": 100.21,
+      "eps": 0.91,
       "dividendYield": 0.26,
       "fiftyTwoWeekHigh": 182.72,
       "fiftyTwoWeekLow": 80.83
@@ -218,8 +218,8 @@
       "price": 66.92,
       "changePercent": 0.48,
       "marketCap": 149157183488,
-      "pe": 23.32,
-      "eps": 2.87,
+      "pe": 23.24,
+      "eps": 2.88,
       "dividendYield": 5.8,
       "fiftyTwoWeekHigh": 80.65,
       "fiftyTwoWeekLow": 62.42
@@ -242,8 +242,8 @@
       "price": 646.95,
       "changePercent": 7.6,
       "marketCap": 734245748736,
-      "pe": 8.7,
-      "eps": 74.33,
+      "pe": 8.09,
+      "eps": 79.98,
       "dividendYield": 0.09,
       "fiftyTwoWeekHigh": 1255.0,
       "fiftyTwoWeekLow": 221.69
@@ -290,7 +290,7 @@
       "price": 26.85,
       "changePercent": 3.19,
       "marketCap": 10759546880,
-      "pe": -16.63,
+      "pe": -19.68,
       "eps": -2.12,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 133.86,
@@ -329,33 +329,33 @@
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "S&P 500, Nasdaq reach record closing highs as focus pivots to earnings - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0p5VWxQQ0ZmUUI0Vk5wRUVjTUJhZjZGUlZjU2tWU1AtOEdqYjZ0OFRtRXNrUVdrTFlNZjVWdzluRjUyaWhHTlYxMG5Yc21pMHFubTdiX1RIRTRUSnB4UTZPckRMZTlzTHBEbkZKU1ROMTZpWE9lMXhPQkhyQmhBV3JNdkFrQVk?oc=5",
-      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "title": "Stock Market Today: Dow Jones, Nasdaq, S&P 500 Fall on November 10, 2026; Oil and Gold Retreat - Eurasia Business News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnAwU2t5T2szQUhFeXdXUVk0WnZ2Qi1hanhRcnZsaVk3VEpKSmhFeFI5Y3FiOXdvN2dtbEZlZkdCZW9aWDlUOGZaS2t2aHJ0bHZCMFdSTmxXWjhRMExMWmJCODhwQVlvV3gtckVNZm9nREVLVE9GaDFNUXJMVzVLTXJPWk85aUhheTlRT3ZGanNNSW44RFNXTVR5R1FuUTJPQUItSXZBT1UzSEtRVmxMUldGeXJyZ0FGczFsNDR6QXRzMDZJUW1ibklwRWg?oc=5",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "Nasdaq notches record-high close, AI optimism reignites and Treasury yields retreat - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbUY0bG1IQkExN3pxSFZoX1VGN0hTNkluZ1hFd1F6VzZwdWtPRExzOXRnS0prRjV1M0I3U2tfUnhZcmJSQkV6STFKbUo2YXB6S1RhNUkycUFJUXg3UXA0WW9CWkRYaVVVUGRqRmRtUERCU1I4M3ZMYXhETmY1Q3FZQU9Ob1MtMzRONFc3NVFrNzVpcTQySVRzd1dENmcxdw?oc=5",
-      "published": "Mon, 21 Sep 2026 07:00:00 GMT",
+      "title": "Stock Market Today (Nov. 6, 2026): Nasdaq, S&P 500 rise after midterms AI rout - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclZVaHI4UmZ0RFgwbUFDVDl0VURYSlp1RnBLN0FkY1ZBNUZacDd2ZU9tN050ZlpKR2s4QXlMRFdmaHdsOEZVaGRHTHBlZk9pWksxajhLNTV2Q2F1Y1Y5WVctQ3kyUkMzYmMzME9hYTVwZFJXZ2Y2WTJ5QnRSbUtKZGRoWExKazAtWXJXWW9Bd25qWXM?oc=5",
+      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "Should You Buy Nvidia After Its Sharp Decline? Warren Buffett’s Long-Held Investment Philosophy Provides a Clear Answer - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT3ZDaWhTMllvUEx6RzRWLUpFQW11TnpqYXZiTi1VZzdjUVl2aUhYUUVVeHctWVdiMmJCXzVaRDhFX2xmS2k1QWM2M1VpcWtqQVBiUDV2dXRXNWQ3MEI4N2pmcjB3UVo5bXNqbDFMMG5MOU9sWVIyTlk4b3ZhRTVUZDEwd3prLVVxX092d2xZc1dqZmYwcE5yemF5S2s?oc=5",
-      "published": "Thu, 26 Nov 2026 17:35:02 GMT",
+      "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZBZGpzZjRlUjBiejNzazFTdEFqUmRxV0QtMW11MEdYampNcUs3QVYzOGN1RlZrNF9VbURDRUZuM05jdW4xXzVIS1IyS29QMU1ZTHZVcHJjLW9IMjZmYzhXRW1YeGhvam5nRkJkVlFZdmIzNXBuZWxrbWthOXVpQk5QT1RSMkNKUTlvREQtcHJRUQ?oc=5",
+      "published": "Sat, 28 Nov 2026 17:29:43 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "Tech stocks are volatile as AI fears overshadow Huang’s Nvidia return - CNN",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1FuS01WaVlhenhqc2I2M2hUckJlTm9fUjZ3N2ZjSmtTM3pCSkktYzlUM094TkV2NFROMjBseXlla2R3US1xRjh1QktLalI3dmVHZ2dpWGY4UEVXa2lKemFvX2doTXZ3d0FOTkV3NW5aYlZBWk9HZzhUa19aZW1GbWVmWFlvQQ?oc=5",
-      "published": "Wed, 25 Nov 2026 14:02:14 GMT",
+      "title": "Prediction: This Is What Nvidia Will Be Worth in 2030 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHBCRzd4aFpVWEJHamdnZWlVRVc1aURLSU5CZzBWazVaLTNMeWF1WU9VZmZtVTdaN0xLazdmUTk2dDVPczQ1NTlycldka3kzV3pzdmNhMDNmeENoX3ByOFdkUzN5ektpd3pJMGJmcnRtRkROb1RMV1pQUF9kc1NoTGdvVE5EZEwwUkphZHZRT1VWWUx3VmVwbVJsMA?oc=5",
+      "published": "Sun, 29 Nov 2026 06:00:02 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "Nvidia Stock Has Found Its Next Big Catalyst, Making the Stock a Once-in-a-Decade Buying Opportunity. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNlYtanViOVZ0ZUxOeUxTeXpWaXE5Slc5R2tLNjU4UDI3YzVEUnV0ckNfQ1QtOGxySUI1REtKd3JSQ3RqOF9ab0VCVDlrMk9maFFTbEtNRHdtbHJPTzM3MHlENl81WjFYdUJueGdtQ3F5Q05lMTJIWnRtaFR1OG41a0VoVGtTN0JwaUI5WTN4SnJhV1VfRFZ5S200TUxISFZKYmZJNjh0bWxMLTktaERMX0FWN1JxLWl0dFNNeXY4a3BabHVIMlQ2QkNXSVhYZldJZUJzVEtuc2NxZw?oc=5",
-      "published": "Thu, 26 Nov 2026 17:57:02 GMT",
+      "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdG82djR2dmFuUGR1Zk1qMTFBOGpOQ1h5Uld1NWxDMkdEd254WWhtMFdZaTZzZkUtQ1NaMVllNEUzdGhucW11MWlBWnZCSXc5REhLaVVNX01XVXJmTTJ6WDVHZVF0d09vdFFBUm5McGN4TWRmbDRSVVVzZWNjU2ZURVZ0SHoyRzJZYnc?oc=5",
+      "published": "Fri, 27 Nov 2026 06:31:28 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
@@ -365,15 +365,15 @@
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
-      "title": "Berkshire Hathaway 13F: Purchases Outweighed Sales, Alphabet Most Traded in Q2 - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3NWYUNTckx3N2xMay1pZFQ0OTF4QmlrZk9abjhaZm14UnpsSTdKajR3Q2U5UXIwWGxUMXBjS2NtMy04dnc2eTFOWVJET3h4VVhPdVZGeEdlMmg5d1Qyank0UDN4cWxyQnBrbUNvMWs0dklHeGdmM1Y5UlV6WDRQSkdEWDlVNlRMRVUxT2oyMTBEQ2M5QklISThhU2RYMXF1RnZoLW1pYWw5alVTRnl0TjVvMFgwUzR3?oc=5",
-      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "title": "Berkshire Hathaway 13F: Sales Outweighed Purchases; Swapping Bank of America Stock for Lennar - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcFRwNGRSRVhqRG5BZ1c1UHB2SlptOG45Vmotd2R6ZnpieDhES0tTMzR4aVlYWk91ZC1jSEJUZ1J0cUZTYWhFWG5lT1BlZzB5NW9uQUt3dU9wMVdJMEpjV0V5M1hwUFZwMTBncGJvSHBtUXFsS0ZqclVLRHhqb3B4OWVFdkcyaWg5MU9LSUF5NEM1ZXp4YU9ra3F6YnBWZDFYVFQ2SDhUYWRTU3NSaTNLSHZaQjFLN25CbC0wbHJMd2ZqSUtEcWVB?oc=5",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
-      "title": "These Were the Biggest Changes in Berkshire Hathaway's Holdings for Q2 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlE5UE9oeE9fSC12MVFXczkzR3RhWFhzU2FVc1lOaEJfaWxCTjlkZlN4TUdZN19pRnllTnJaNDV0bjk3QXJNWEVNVmxJWmtFelYybUJIanQtLVlXcFNlWDlCUTZNdkRCOFRiYzhEa1RtZGRKMzZYbUZQRFcxaVprSWNPdlJpRUNNT0xQdW15cGItZ3RSV3ZtNDJ1bHozdWxwcDhwaUpIWDFfY2U0d3RpSDlzSQ?oc=5",
-      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "title": "Berkshire Hathaway Slashes This Top 5 Stock; Nvidia Boosts SpaceX - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmtSdzA4SVl6UlZEclpaQVd2b2NSaXRLQWZDTzVIQ3dRYnU2elJoVEtmbFhWb0tMbVZiSVVnMHVSWHdRS3V2VW5uYmY3cnFWU1FHbmo1aF85QzFVY0VCVnRRcXZLSHFGNGlfWExtRlJpRU5idDgxMGlKWWlQdVhwZmkyZFVtVnNsTHc2SzVoXzR1R2xLXzVfMFJ1RnJCU2RJZDJj?oc=5",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
@@ -407,9 +407,9 @@
       "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
     },
     {
-      "title": "TSLA, MU, CRWV and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week (CORRECTED) - Tesla (NA - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTEFZQkJBUmRGZTlSWGFjY3FHYjFiNVEtTE55LXJpYl91SmZOTlFpVE5IXzFLaVBsWWRuTXFTWC1SVUlpNk0yZHJYVEFDNGstVFlFMnd2YmtLeWo5MEU3cGxQcEFjZEpxVVB2YVdneV9YSEdnZVl0QzJFMkhDbVZHVTJ0TDZBVm10blV0NUtEX1VZQkhpSlJKUjNLRTF3c3lJNFVib3otTHdJMnpZSTE1OHdLTFAtWG9vZ3RINDJyUGtYQ3FyX0JTTWF0c1BhNmc?oc=5",
-      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "title": "TSLA, AMD, MU and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcW8zWXV5V1RtQ19iRm0xb0JLbHBheHNTWXcxS1AtVl9feXNpcHNVdjB0R2ozcWlkWEp0ZGQ0VWo4LUowS0tFazJ5MlpVWS1KVmpoSlhmNm1aRV9BT2pPUnkzaHZqQVQwc0x0cHdDbk4zb1ZEVkFZSUVtQnRKdEhSdTFzV2lKNk9QYmJuNWVOUkMwMGJsWF9ySUZkejduTFRjbzhIenNZMlB0VndWTkJKY0FkTG9Rdkk4eGE0MERpWDNSNDlYUGkweXlvR2toQQ?oc=5",
+      "published": "Sat, 07 Nov 2026 08:00:00 GMT",
       "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
     }
   ],
@@ -420,8 +420,8 @@
       "price": 646.95,
       "changePercent": 7.6,
       "marketCap": 734245748736,
-      "pe": 8.7,
-      "eps": 74.33,
+      "pe": 8.09,
+      "eps": 79.98,
       "dividendYield": 0.09,
       "fiftyTwoWeekHigh": 1255.0,
       "fiftyTwoWeekLow": 221.69
@@ -468,7 +468,7 @@
       "price": 26.85,
       "changePercent": 3.19,
       "marketCap": 10759546880,
-      "pe": -16.63,
+      "pe": -19.68,
       "eps": -2.12,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 133.86,
