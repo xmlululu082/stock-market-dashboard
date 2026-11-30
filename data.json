@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:25:33.450950+00:00",
+  "updatedAt": "2026-11-30T07:05:32.871911+00:00",
   "marketPulse": [
     {
       "label": "自动行情",
@@ -14,8 +14,8 @@
       "price": 358.54,
       "changePercent": 0.83,
       "marketCap": 5210368901120,
-      "pe": 39.93,
-      "eps": 8.98,
+      "pe": 39.62,
+      "eps": 9.05,
       "dividendYield": 0.3,
       "fiftyTwoWeekHigh": 360.83,
       "fiftyTwoWeekLow": 243.42
@@ -50,8 +50,8 @@
       "price": 49.07,
       "changePercent": 1.09,
       "marketCap": 338593251328,
-      "pe": 11.71,
-      "eps": 4.19,
+      "pe": 11.57,
+      "eps": 4.24,
       "dividendYield": 2.61,
       "fiftyTwoWeekHigh": 65.23,
       "fiftyTwoWeekLow": 46.12
@@ -302,7 +302,7 @@
       "price": 12.99,
       "changePercent": 5.7,
       "marketCap": 3928008704,
-      "pe": -16.56,
+      "pe": -18.18,
       "eps": -1.62,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 50.73,
@@ -329,58 +329,52 @@
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "Stock Market Today: Dow Jones, Nasdaq, S&P 500 Fall on November 10, 2026; Oil and Gold Retreat - Eurasia Business News",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnAwU2t5T2szQUhFeXdXUVk0WnZ2Qi1hanhRcnZsaVk3VEpKSmhFeFI5Y3FiOXdvN2dtbEZlZkdCZW9aWDlUOGZaS2t2aHJ0bHZCMFdSTmxXWjhRMExMWmJCODhwQVlvV3gtckVNZm9nREVLVE9GaDFNUXJMVzVLTXJPWk85aUhheTlRT3ZGanNNSW44RFNXTVR5R1FuUTJPQUItSXZBT1UzSEtRVmxMUldGeXJyZ0FGczFsNDR6QXRzMDZJUW1ibklwRWg?oc=5",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "title": "S&P 500, Nasdaq reach record closing highs as focus pivots to earnings - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0p5VWxQQ0ZmUUI0Vk5wRUVjTUJhZjZGUlZjU2tWU1AtOEdqYjZ0OFRtRXNrUVdrTFlNZjVWdzluRjUyaWhHTlYxMG5Yc21pMHFubTdiX1RIRTRUSnB4UTZPckRMZTlzTHBEbkZKU1ROMTZpWE9lMXhPQkhyQmhBV3JNdkFrQVk?oc=5",
+      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "Stock Market Today (Nov. 6, 2026): Nasdaq, S&P 500 rise after midterms AI rout - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclZVaHI4UmZ0RFgwbUFDVDl0VURYSlp1RnBLN0FkY1ZBNUZacDd2ZU9tN050ZlpKR2s4QXlMRFdmaHdsOEZVaGRHTHBlZk9pWksxajhLNTV2Q2F1Y1Y5WVctQ3kyUkMzYmMzME9hYTVwZFJXZ2Y2WTJ5QnRSbUtKZGRoWExKazAtWXJXWW9Bd25qWXM?oc=5",
-      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "title": "Nasdaq hits record as dollar and Treasury yields climb, oil prices ease - Euronext Markets: Real-time Stock Market Data | live",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSHluNzA2NkN5ZkVXVzlJVmdmSVRfbEhMUWMtV2dIVktlakh3TGFybm5fMnQ3RFgzUkdqMUFaOHZNNVVfSTRYd1JEbmhOZkxXUndEV2JidG5iRnJ4ZmhVQW15dHNPQUFpRXdQdENtLWNIcmNUNEdPSWRZU0Z2MHNoV0FDQmhyUXhZTjVMeE4yTmNqMXJCNlFsaG9Nd0NPTXJVb0NVSEdGMVlmX21ESTQzNA?oc=5",
+      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZBZGpzZjRlUjBiejNzazFTdEFqUmRxV0QtMW11MEdYampNcUs3QVYzOGN1RlZrNF9VbURDRUZuM05jdW4xXzVIS1IyS29QMU1ZTHZVcHJjLW9IMjZmYzhXRW1YeGhvam5nRkJkVlFZdmIzNXBuZWxrbWthOXVpQk5QT1RSMkNKUTlvREQtcHJRUQ?oc=5",
-      "published": "Sat, 28 Nov 2026 17:29:43 GMT",
+      "title": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQlpLQTVoaWpZMnJRZW9DeXR0eFZxY09DSHpocGlBQ19wcDNkZWZHQ0JjZ2NnQVdiMGVncDhpU1pyLXFhY2wzM01mMWZlTmRQZUt3c3RrUmVRRFk2d0FvbUNPWW9iV0VaekFDQjg1MXJDaEJNM2RjSkhuTVl1NmtsUTBWSmZvN2Y5V3ZmaEJfMzE5dC1UWHpzWmRFN1ZuS3RzQWFNTkVlX1B0VTh3aGxyM2NsQ08zQl95Vmg3Z25oSk4yTHhDWkVMUTFwZ3ZxVHM?oc=5",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "Prediction: This Is What Nvidia Will Be Worth in 2030 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHBCRzd4aFpVWEJHamdnZWlVRVc1aURLSU5CZzBWazVaLTNMeWF1WU9VZmZtVTdaN0xLazdmUTk2dDVPczQ1NTlycldka3kzV3pzdmNhMDNmeENoX3ByOFdkUzN5ektpd3pJMGJmcnRtRkROb1RMV1pQUF9kc1NoTGdvVE5EZEwwUkphZHZRT1VWWUx3VmVwbVJsMA?oc=5",
-      "published": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "title": "Meet the Industrial Stock That Soared 18% the Day Jensen Huang Returned - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzVUNzlLR3FUWGJrazgtQ0d4T2lpYWNldEZfM2xTSzlxb0FfU2JHOTlJbXU5Q282aXowRHNXNHlwZjhmS243VjN5U1BhbnF0RWMwRXpja0RlT1BYTzlRcHlrTVB0ZENQNWlaRHl2TGYyZ21HY0NrWEczQ2dIVVBYMV9aV29VejFaZnk1NG5PWjlMZjNvaERXdjJwX3Z5SjNzQUJFMkQ2eXdSeFd6QVF1ei02Yw?oc=5",
+      "published": "Sun, 29 Nov 2026 23:30:02 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdG82djR2dmFuUGR1Zk1qMTFBOGpOQ1h5Uld1NWxDMkdEd254WWhtMFdZaTZzZkUtQ1NaMVllNEUzdGhucW11MWlBWnZCSXc5REhLaVVNX01XVXJmTTJ6WDVHZVF0d09vdFFBUm5McGN4TWRmbDRSVVVzZWNjU2ZURVZ0SHoyRzJZYnc?oc=5",
-      "published": "Fri, 27 Nov 2026 06:31:28 GMT",
+      "title": "Nvidia’s stock has tumbled 28% over one chaotic month. The next big test lies in the week ahead - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeURNTkpvdzc0bWdfT2lqa1k5OHMtYm8yWnBCQUllWk45bUp2d0lVazFWV3hQTUVMWVRVdjV3c0d3MFBJUWxfb0RRY283eXE5M3U5ektvSnhfV1FFNkpST3Rvb0JYRWw3bmVlMUVWMHZlSEQxOUFkVXEwV19zNi1ZXzJNMWhNblpLUW9DV29NcHljT3VJNnRLeWZwanRSMGl1X0c2YUVwaGlWX3hUOWEzZUI2VVA3R2ZIV3BZcEZjQThzMk1yWThBUFl2bmI2Y1ZV?oc=5",
+      "published": "Fri, 27 Nov 2026 14:56:00 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
       "title": "Warren Buffett’s Top 10 Stock Picks: Latest 13F - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlZnQ3VMc05oamVKNEVyYzVoek5QUUNHODlJVjc2ekRvNk9ZZUdZYzNlMlZ3b2sxTERNRzlnLWVfUzhYQ0Y5Y2lCLWtYS3BFVmw5Tk5Nb3prQnhoVEJwbnJHOXc1N2FfNHIzZFNiTW53cldhRW1hdHRMdmtsekNlOVI1VUF5LTZjb043TC1jX2lWbHVvLUpZ?oc=5",
-      "published": "Sat, 21 Nov 2026 16:13:30 GMT",
+      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
-      "title": "Berkshire Hathaway 13F: Sales Outweighed Purchases; Swapping Bank of America Stock for Lennar - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcFRwNGRSRVhqRG5BZ1c1UHB2SlptOG45Vmotd2R6ZnpieDhES0tTMzR4aVlYWk91ZC1jSEJUZ1J0cUZTYWhFWG5lT1BlZzB5NW9uQUt3dU9wMVdJMEpjV0V5M1hwUFZwMTBncGJvSHBtUXFsS0ZqclVLRHhqb3B4OWVFdkcyaWg5MU9LSUF5NEM1ZXp4YU9ra3F6YnBWZDFYVFQ2SDhUYWRTU3NSaTNLSHZaQjFLN25CbC0wbHJMd2ZqSUtEcWVB?oc=5",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "title": "Berkshire Hathaway 13F: Purchases Outweighed Sales, Alphabet Most Traded in Q2 - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3NWYUNTckx3N2xMay1pZFQ0OTF4QmlrZk9abjhaZm14UnpsSTdKajR3Q2U5UXIwWGxUMXBjS2NtMy04dnc2eTFOWVJET3h4VVhPdVZGeEdlMmg5d1Qyank0UDN4cWxyQnBrbUNvMWs0dklHeGdmM1Y5UlV6WDRQSkdEWDlVNlRMRVUxT2oyMTBEQ2M5QklISThhU2RYMXF1RnZoLW1pYWw5alVTRnl0TjVvMFgwUzR3?oc=5",
+      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
-      "title": "Berkshire Hathaway Slashes This Top 5 Stock; Nvidia Boosts SpaceX - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmtSdzA4SVl6UlZEclpaQVd2b2NSaXRLQWZDTzVIQ3dRYnU2elJoVEtmbFhWb0tMbVZiSVVnMHVSWHdRS3V2VW5uYmY3cnFWU1FHbmo1aF85QzFVY0VCVnRRcXZLSHFGNGlfWExtRlJpRU5idDgxMGlKWWlQdVhwZmkyZFVtVnNsTHc2SzVoXzR1R2xLXzVfMFJ1RnJCU2RJZDJj?oc=5",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "title": "These Were the Biggest Changes in Berkshire Hathaway's Holdings for Q2 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlE5UE9oeE9fSC12MVFXczkzR3RhWFhzU2FVc1lOaEJfaWxCTjlkZlN4TUdZN19pRnllTnJaNDV0bjk3QXJNWEVNVmxJWmtFelYybUJIanQtLVlXcFNlWDlCUTZNdkRCOFRiYzhEa1RtZGRKMzZYbUZQRFcxaVprSWNPdlJpRUNNT0xQdW15cGItZ3RSV3ZtNDJ1bHozdWxwcDhwaUpIWDFfY2U0d3RpSDlzSQ?oc=5",
+      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
       "query": "Berkshire Hathaway 13F holdings"
-    },
-    {
-      "title": "Market Outlook: Which Canadian Stocks Could Outperform Before Year-End? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ3BBMHBvRml2ajJhUzIzQUQxRzNUMGZtZV9YN1U0WEZwOUZiZVJtU1ppQ0p4WTlzdTFZZnRmUnZZZmtGWFJFb2Zyd050TmtVNXhDcEZveVpNNTlxdVF1cFlIZWt1UFgzZHBFZUVrdGxnNy1jdXA3aHVhVExtMTNIVGNrTExzMDVrdS1TbHl4bHUxTEtiWWJoR21OdXkwaXVydU9heEdBUnE1SnZsRUZPTEVNVDRQZEZpOVJKaS1uNGR3aVl1YWRZNmZZWEF4TVA5eHFlUTdwRTBMQ2pOOV9vVG9YVW9kYkQyVGc?oc=5",
-      "published": "Wed, 25 Nov 2026 18:13:39 GMT",
-      "query": "Canada TSX banks energy Shopify Cameco"
     },
     {
       "title": "These Stocks Led the Market in Q3 2026 - Morningstar",
@@ -389,9 +383,15 @@
       "query": "Canada TSX banks energy Shopify Cameco"
     },
     {
-      "title": "With Canadian Stocks Soaring, Here’s How I’d Get in on the Bull Run - The Motley Fool Canada",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXQ3UE02YWxIaUozdEVqWjJrdXNzYjN4d0pzb05tT3FKb1lqRUJZTjJzRUVPeGtyNER1dVRDRy1kcVlMVmZVYWtLSG9GY0JjOHVaS2xDOUdvMWgtN25VRlUxR0NHV1J5b09rX0xsZjVfM0QyZ3hSV2loaXREYjhVa1BremR2eUl1cl9fbkFJSTJyZGk3Nkh2WV9xS0I?oc=5",
-      "published": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "title": "Market Outlook: Which Canadian Stocks Could Outperform Before Year-End? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ3BBMHBvRml2ajJhUzIzQUQxRzNUMGZtZV9YN1U0WEZwOUZiZVJtU1ppQ0p4WTlzdTFZZnRmUnZZZmtGWFJFb2Zyd050TmtVNXhDcEZveVpNNTlxdVF1cFlIZWt1UFgzZHBFZUVrdGxnNy1jdXA3aHVhVExtMTNIVGNrTExzMDVrdS1TbHl4bHUxTEtiWWJoR21OdXkwaXVydU9heEdBUnE1SnZsRUZPTEVNVDRQZEZpOVJKaS1uNGR3aVl1YWRZNmZZWEF4TVA5eHFlUTdwRTBMQ2pOOV9vVG9YVW9kYkQyVGc?oc=5",
+      "published": "Wed, 25 Nov 2026 18:13:39 GMT",
+      "query": "Canada TSX banks energy Shopify Cameco"
+    },
+    {
+      "title": "5 Top Canadian Stocks to Buy in August - The Motley Fool Canada",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFdHFRNnBXdFNWUm1tZXlpZFoteVpndFFfNWRIckpPS1dDbXlmRllYTmFsemFBRG1ET0NNVjVFc0M3T0x6eHk3R0JYMzZmQ0JhQ2xBallGOUFYajNoeHp6Tk9MZ3NQUXlvVVl4VUNpbjZWaDZRY3VsREVn?oc=5",
+      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
       "query": "Canada TSX banks energy Shopify Cameco"
     },
     {
@@ -480,7 +480,7 @@
       "price": 12.99,
       "changePercent": 5.7,
       "marketCap": 3928008704,
-      "pe": -16.56,
+      "pe": -18.18,
       "eps": -1.62,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 50.73,
