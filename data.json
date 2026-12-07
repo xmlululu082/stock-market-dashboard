@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:34:53.901839+00:00",
+  "updatedAt": "2026-12-07T07:04:19.529909+00:00",
   "marketPulse": [
     {
       "label": "自动行情",
@@ -26,8 +26,8 @@
       "price": 309.04,
       "changePercent": -1.28,
       "marketCap": 207227387904,
-      "pe": 17.82,
-      "eps": 17.34,
+      "pe": 17.41,
+      "eps": 17.75,
       "dividendYield": 1.23,
       "fiftyTwoWeekHigh": 387.49,
       "fiftyTwoWeekLow": 290.97
@@ -323,6 +323,12 @@
   ],
   "news": [
     {
+      "title": "U.S. stocks close | The Nasdaq and S&P 500 posted a third straight gain, while the Dow logged a sixth consecutive daily rise; AI-related trading continues to rebound, with AMD up over 8% and Intel up over 5%; U.S. Treasury yields returned to 5%, and geopolit - 富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPai1EZkNuc0VYZFRTZlJ1VjZoRWtFNWZ6dDBiSDFaQlBOMEdMa1oxbmFTVzFsVEJWelMxUDRlbFY2MlAzMy1YejMycndUYnRSZWdoMjVyNUhfbEM0QnVIZ2Y0Z0JTczdkSkxlRDVBU0tBVExJZzJOaFppRXJncWhCRS1JZTBsNUdUblFuNW9DTWtaQQ?oc=5",
+      "published": "Sun, 06 Dec 2026 13:17:22 GMT",
+      "query": "US stock market today Nasdaq Treasury yields oil"
+    },
+    {
       "title": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields - Eurasia Business News",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdjZrNE5UaWZTVHNDNkpPNmNIX3pOaUdSelZWbXB6Y2hfcnYwUUNHTmw5UzFSSWQ4alFXanliQ2ViWGM3SEw0T0c3VEFTdHlWZ242eDZEVFZoZzF1eTVyVWIzdjJwTXF4RkZGdGk0WEpCYmM2cEpJdDdqckY4WVhVRTJWa1JLNzIxZ1VlRDE4M2JNR20xdTYyZng1UC11LWtzcVpKZ0p1QXJad19uZ2Jiczk5ekVhWUxNTkhqTnVVZEhvZW45UzJIbjBTMGt3QQ?oc=5",
       "published": "Fri, 04 Dec 2026 16:32:44 GMT",
@@ -335,27 +341,21 @@
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "U.S. stocks close | The Nasdaq and S&P 500 posted a third straight gain, while the Dow logged a sixth consecutive daily rise; AI-related trading continues to rebound, with AMD up over 8% and Intel up over 5%; U.S. Treasury yields returned to 5%, and geopolit - 富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPai1EZkNuc0VYZFRTZlJ1VjZoRWtFNWZ6dDBiSDFaQlBOMEdMa1oxbmFTVzFsVEJWelMxUDRlbFY2MlAzMy1YejMycndUYnRSZWdoMjVyNUhfbEM0QnVIZ2Y0Z0JTczdkSkxlRDVBU0tBVExJZzJOaFppRXJncWhCRS1JZTBsNUdUblFuNW9DTWtaQQ?oc=5",
-      "published": "Tue, 01 Dec 2026 22:54:19 GMT",
-      "query": "US stock market today Nasdaq Treasury yields oil"
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5",
-      "published": "Fri, 04 Dec 2026 21:14:42 GMT",
+      "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5",
+      "published": "Fri, 04 Dec 2026 14:54:28 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVV6bng0UDBUNGdYWWctYzh4VWNQaEc3VloxZVpoWmFiWjNtc3BtRTZwRGhnM3hubmxoNlFDcWRZYlViblZQalp2VlhJVnFRMEZjVl9vaUp5MmhNT0cwNERfNGc2QlNtWUdla3p6eExZNGRvQXQxYU1uaGw5bGQ1ajAwdjRKWVZxU2hPYXZ5VHhwWDJEVl94MVNfTk1CZ2M?oc=5",
-      "published": "Sat, 05 Dec 2026 06:35:02 GMT",
+      "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
+      "published": "Sun, 06 Dec 2026 22:31:49 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "Is Nvidia Still a Millionaire-Maker Stock? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXFmOHFSQWtCWEo2djhSM3drVlBQbGZlOVVydnN3QlJSQWxGWE5iYW9GSzNPV3VmMl8wS3Z3ODhBSUh1bVpPeHZCQ2o3N3VNN1kzMHozRWlpNTlNYXRTT0d6UTN5VlR1ZlBhY1ZPZFlJeVF1SXZ5SUJTQ2JIdk1vYVNOMmRNQ3BsdnZEOW81MW8xUk5SWFd5c2VRemFXS3FiNGRZ?oc=5",
-      "published": "Fri, 04 Dec 2026 09:25:02 GMT",
+      "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1RwSmtCSFpFOWlEa1ZHMUN5RllQQnpkRE5iWEFValJJLXRtSjE4M0hFcmIzRXF2NUptU0pJZEFkOGE1RVhoODhrSE9ZX25kV2g2TUlqa0lwM0VZZDJsU0xtUFd0WVVaLVZQeXJlQXdNNTdxZU9hbmhkck1zcEh2TmcwNk1IYlJZV3o0cS1KTkRMcjNjRmFmYTZPM3Z3TWtMLWZWanhyWlVOWE1GSzM3TG9YMmJrQQ?oc=5",
+      "published": "Sat, 05 Dec 2026 19:58:02 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
@@ -365,15 +365,15 @@
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
-      "title": "Warren Buffett’s Top 10 Stock Picks: Latest 13F - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlZnQ3VMc05oamVKNEVyYzVoek5QUUNHODlJVjc2ekRvNk9ZZUdZYzNlMlZ3b2sxTERNRzlnLWVfUzhYQ0Y5Y2lCLWtYS3BFVmw5Tk5Nb3prQnhoVEJwbnJHOXc1N2FfNHIzZFNiTW53cldhRW1hdHRMdmtsekNlOVI1VUF5LTZjb043TC1jX2lWbHVvLUpZ?oc=5",
-      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "query": "Berkshire Hathaway 13F holdings"
-    },
-    {
       "title": "Berkshire Hathaway's Q3 2026 13F: What Was Bought, What Was Sold, And What Stayed Put - Hedge Fund Alpha",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTURTSkZKUHNzeXBzQ3UwZWtIYi1lM1hxV1h3Y2c5Q3lFMjcxUkdSVHlkZWpzRFJSckZPVVFkbGFYRUxOWVFMd3FVNk92bUI2ZFg3bEh6eDlOQUhkeWxJWXNNM1U4UWdWcUwzVDFySXA?oc=5",
       "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "query": "Berkshire Hathaway 13F holdings"
+    },
+    {
+      "title": "Warren Buffett’s Top 10 Stock Picks: Latest 13F - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlZnQ3VMc05oamVKNEVyYzVoek5QUUNHODlJVjc2ekRvNk9ZZUdZYzNlMlZ3b2sxTERNRzlnLWVfUzhYQ0Y5Y2lCLWtYS3BFVmw5Tk5Nb3prQnhoVEJwbnJHOXc1N2FfNHIzZFNiTW53cldhRW1hdHRMdmtsekNlOVI1VUF5LTZjb043TC1jX2lWbHVvLUpZ?oc=5",
+      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
@@ -383,27 +383,21 @@
       "query": "Canada TSX banks energy Shopify Cameco"
     },
     {
-      "title": "Market Outlook: Which Canadian Stocks Could Outperform Before Year-End? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbkxkN2ppa0JNZ0RqRnkwb2VwYUItRHhHRW9wTzRTNFhnRGRJd1ppRjhERno3NFVyUlRhNERfVURwYVZoN01rVVF3RS1YT0ZLdmltd3lIRG90cHNVMnVIelUyRFpRNVZPQU54amQ2XzJneVdnN2d0UXlCSGp0MkpqTElGSFZHSUZyNzdxbHQ3WHYzM2V4WTN3clFGMUNkWC1JalR3cEswc2Zja2UtZVg5R1B2QVU1aVREZGhHSFR3MDhubTNIWHZ4N2hjaWNRbkdBSTRISkQyTEpZWEhVa1BjOHNFNEFVLXlLRjVfcg?oc=5",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "query": "Canada TSX banks energy Shopify Cameco"
-    },
-    {
       "title": "With Canadian stocks near all-time highs, Harvest ETFs pushes new 'put and call' funds - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS2p0aWg5X3hDQjRTMVZ0MVdFNTBOWXlBcGZjQ0hLTXdHU1FmV2M3bW5TT3RNNVQ4VVc1MUhpUFlpTVg4V1dQeVB0MlVJbkJZeUdnS3dmb0pKOFBxX0xsbERPUl9vVW82MkpncjN0cWRCRlhUeks2WHAteE02MWlIbGlHNmk3SlBlcW1ac1FzQmFDWjNuNlBVNzZtM2traVNCeE8tSjgzb1U2VUYyVTB6Ui1VNm9rejh2U1ZiRzQ4YWxDQ21IR001OHBOUTc?oc=5",
       "published": "Mon, 02 Feb 2026 08:00:00 GMT",
       "query": "Canada TSX banks energy Shopify Cameco"
     },
     {
+      "title": "With Canadian Stocks Soaring, Here’s How I’d Get in on the Bull Run - The Motley Fool Canada",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXQ3UE02YWxIaUozdEVqWjJrdXNzYjN4d0pzb05tT3FKb1lqRUJZTjJzRUVPeGtyNER1dVRDRy1kcVlMVmZVYWtLSG9GY0JjOHVaS2xDOUdvMWgtN25VRlUxR0NHV1J5b09rX0xsZjVfM0QyZ3hSV2loaXREYjhVa1BremR2eUl1cl9fbkFJSTJyZGk3Nkh2WV9xS0I?oc=5",
+      "published": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "query": "Canada TSX banks energy Shopify Cameco"
+    },
+    {
       "title": "NBIS, SMCI, CRWV and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - TradingView",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFI3T045Vkc0eVU1MUI3VmlJQVFsQWpjWTdqREpNQVoyc19qYzRfek5WZkQtV2I0ZjRYcEtuV2hrc2dsNllZUS1jUzVCN2kwVzQ4ekVoM3RBX05XWWItUFNmQ25RV1V6VGpncUdnQjluY3NrbFBFRTgwSEl2SVdjTGZpQTAtNHJlODJEVDFrSWFUZDdJb1R5RkVUZkc5SHc0NEtMZ1JaMnFCeVJtS0EtUmdINXJzNTNnNFhScmVzTS1XRUpBR25oUGppZUF1bnlBQWRjMzJR?oc=5",
       "published": "Fri, 14 Aug 2026 07:00:00 GMT",
-      "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
-    },
-    {
-      "title": "The 3 Most Promising Canadian Stocks Everyone’s Talking About on Reddit - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVTBWVDZ6QjNMczVuRjgyM1gxLVUyRWNpS2ZOTTg1dncycGlEdjU5WDBpa0tUSUNSdk4tcG9YUHhtNTZRc3gwWVluZmZjQlVHYTMwSWVjbGlibExvMnJaYzMzUmlPNkloMkU1ejFhVW9jOWUycmUyaHVoOGRLLTB3dDFQbkpEQ25X?oc=5",
-      "published": "Thu, 09 Oct 2025 07:00:00 GMT",
       "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
     },
     {
