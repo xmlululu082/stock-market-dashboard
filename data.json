@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:29:18.465270+00:00",
+  "updatedAt": "2026-12-20T04:13:43.126765+00:00",
   "marketPulse": [
     {
       "label": "自动行情",
@@ -14,8 +14,8 @@
       "price": 337.76,
       "changePercent": 2.75,
       "marketCap": 4908390023168,
-      "pe": 37.61,
-      "eps": 8.98,
+      "pe": 36.59,
+      "eps": 9.23,
       "dividendYield": 0.33,
       "fiftyTwoWeekHigh": 360.83,
       "fiftyTwoWeekLow": 243.42
@@ -66,7 +66,7 @@
       "eps": 13.62,
       "dividendYield": 3.62,
       "fiftyTwoWeekHigh": 236.48,
-      "fiftyTwoWeekLow": 147.19
+      "fiftyTwoWeekLow": 148.7
     },
     {
       "ticker": "OXY",
@@ -98,8 +98,8 @@
       "price": 354.56,
       "changePercent": 0.49,
       "marketCap": 135470014464,
-      "pe": 12.64,
-      "eps": 28.05,
+      "pe": 12.43,
+      "eps": 28.53,
       "dividendYield": 1.16,
       "fiftyTwoWeekHigh": 384.26,
       "fiftyTwoWeekLow": 296.06
@@ -110,8 +110,8 @@
       "price": 471.27,
       "changePercent": 1.17,
       "marketCap": 81258291200,
-      "pe": 30.4,
-      "eps": 15.5,
+      "pe": 28.37,
+      "eps": 16.61,
       "dividendYield": 0.88,
       "fiftyTwoWeekHigh": 546.88,
       "fiftyTwoWeekLow": 402.28
@@ -122,7 +122,7 @@
       "price": 23.49,
       "changePercent": -0.04,
       "marketCap": 27808143360,
-      "pe": 11.48,
+      "pe": 11.54,
       "eps": -2.93,
       "dividendYield": 6.81,
       "fiftyTwoWeekHigh": 28.09,
@@ -241,12 +241,12 @@
       "name": "Micron Technology, Inc.",
       "price": 806.37,
       "changePercent": -6.22,
-      "marketCap": 915176947712,
+      "marketCap": 911726346240,
       "pe": 7.76,
       "eps": 103.97,
       "dividendYield": 0.07,
       "fiftyTwoWeekHigh": 1255.0,
-      "fiftyTwoWeekLow": 251.75
+      "fiftyTwoWeekLow": 268.29
     },
     {
       "ticker": "SNDK",
@@ -258,7 +258,7 @@
       "eps": 15.64,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 294.3,
-      "fiftyTwoWeekLow": 27.62
+      "fiftyTwoWeekLow": 28.32
     },
     {
       "ticker": "RDDT",
@@ -291,7 +291,7 @@
       "changePercent": 8.32,
       "marketCap": 11268471808,
       "pe": -18.53,
-      "eps": -2.12,
+      "eps": -2.3,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 133.86,
       "fiftyTwoWeekLow": 21.74
@@ -302,8 +302,8 @@
       "price": 12.27,
       "changePercent": 5.96,
       "marketCap": 3710290176,
-      "pe": -17.17,
-      "eps": -1.62,
+      "pe": -15.47,
+      "eps": -1.72,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 50.73,
       "fiftyTwoWeekLow": 10.12
@@ -315,7 +315,7 @@
       "changePercent": 3.74,
       "marketCap": 31097446400,
       "pe": -36.53,
-      "eps": -0.28,
+      "eps": -0.26,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 299.86,
       "fiftyTwoWeekLow": 73.52
@@ -323,15 +323,9 @@
   ],
   "news": [
     {
-      "title": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHdHU1M1NXdOaVZxMGlydDZybHpCdk1wLVVxWjZUY3dYdGlEQXl3Y2N1NWg2ZXpkSDlvVUtWMThuOVV2ZzZnb1RveG1KZWtjUjk2cERFWW1DN0t1ZHYzVG1jNHNJWWFudHhTWlFTOG1oMjFwcGl5eE9kU0ltTFJlRHFtQ2FMQkdud25md2QzT2VUbVIzVnJVbTRlazJDMkhGUzhuNmZ4MzRES0EwSFU5LU9LaXE2REI2cWc4UU9TTElieVE?oc=5",
-      "published": "Wed, 16 Dec 2026 21:30:39 GMT",
-      "query": "US stock market today Nasdaq Treasury yields oil"
-    },
-    {
-      "title": "Wall Street surges as yields creep towards 5 per cent - Daily Voice Of Asia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUlOSmVTTzl0dWRNUUFfX1ZYa0NMZ2tLV3o4TU9EbDJSSVZuU0R2bkZTaFVtTENhUzdvNnlocEZtQUJSbGNvc1VCb3BnNDRHb185VHdvRGF1V0RPaHVqdGJRQjI1eDdobURvNHBtMnFVTk5IUEhxZVhNQWdUV1loNkV0YlYxMXNCdEo4aHlpSkc?oc=5",
-      "published": "Sat, 19 Dec 2026 00:37:31 GMT",
+      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+      "published": "Thu, 17 Dec 2026 23:22:57 GMT",
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
@@ -341,21 +335,27 @@
       "query": "US stock market today Nasdaq Treasury yields oil"
     },
     {
-      "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXl0V1gzV0szOXU5OWhuVlhQcEYzN2QyNTI4WExaT3BxTjVfN0RIQS04MzdBZmYtSFhMWFYtVGpnbFJzMXFfMklvZ29WblJHeFQzanhqYVgwdWllZ1dxRzNhZWpSSFBPSW9nNVdoOWo2OEVSTXdSWWlLT3g3cjVnR2lteDAtVGtaTmYwSTJvWW02LXVHeTYxRnFldjNVUG9RV0xYWkliQUdYdnV0M2M0X0pZVm1qY21YUlNWeHNIeGd0VHJX?oc=5",
-      "published": "Sat, 19 Dec 2026 01:46:00 GMT",
+      "title": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHdHU1M1NXdOaVZxMGlydDZybHpCdk1wLVVxWjZUY3dYdGlEQXl3Y2N1NWg2ZXpkSDlvVUtWMThuOVV2ZzZnb1RveG1KZWtjUjk2cERFWW1DN0t1ZHYzVG1jNHNJWWFudHhTWlFTOG1oMjFwcGl5eE9kU0ltTFJlRHFtQ2FMQkdud25md2QzT2VUbVIzVnJVbTRlazJDMkhGUzhuNmZ4MzRES0EwSFU5LU9LaXE2REI2cWc4UU9TTElieVE?oc=5",
+      "published": "Wed, 16 Dec 2026 21:30:39 GMT",
+      "query": "US stock market today Nasdaq Treasury yields oil"
+    },
+    {
+      "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTS10X1VvcmtkN3hjU2Jjb3RGMkRiajFURVhjSFJPVVdUb1BrSXVXVGVMM2JjQVdHRzRIUDhVTnh4bDV6NWNtQTRPZ1FOc19iaUE1N1I5bWE0ZWl0clhOWkU4MExwR1IzalJXZVp4QmFfYkdQa04yUjRhRjhpelJ2NkRJTVpqbFZCWUxhMHlvWnl6d2FNZ25YOVRBWERCS1A1MTVwZVNn?oc=5",
+      "published": "Sat, 19 Dec 2026 20:52:01 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVzaTZnYU81VWNtdnIyLVVwRUJaMml1RDFxSk93Qy12YzdZZ0FVYlVvcUlEVklHQlZqbUNqa0t5WUF3NFBxZDNYTWZsWDJjY2dyQjRfM01rbGdRN1E0TU5KWmUyQjFESjNBQ0s3MnVCcGkwdlJtN0ZQTFV6MnVPLTFuTnBITnBzZmQ3eGkxZXh5T1RCamZ6WXlTM0ZUa2hVOXBBcU5UTlotd0VvNGRZ?oc=5",
-      "published": "Fri, 18 Dec 2026 12:53:00 GMT",
+      "title": "Norwegian Billionaire’s AI Bet Stumbles As Nscale Shelves IPO Plans - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGljMnpUTzBBWWkyc1FqMjVBbWRzaW1jRzROanhMYmo3NXFzTXZ3RDQ4WWVIc2oyUjV3aXpmN2E1Nm9FR0Q0UWNEbEJUVzBGb3phOVJRWHYzZ3RicW9XVlpHNWtjZUREMVJmSGNHSk5xQy1ya05oZ2VTX0NGdGlPU2hiZFF1UWR3N0RwVDVON3o3ZG1fQ0lpRW5majktdXN6dWV3akwyckZ5TGRWaU1R?oc=5",
+      "published": "Fri, 18 Dec 2026 14:40:56 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
-      "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
-      "published": "Thu, 17 Dec 2026 19:07:53 GMT",
+      "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVI1b015Q1hRdXNvVC1ad2VRSE83dWJfVlJNQzdXZC1qUWhZbDdDd2wzbUFEZmtuN3FWUEIwcTMtRmtRelVxeTFTTS1IRDZfdU1xRXlBR09RSm9EZG0tWW92cG1SaU41TlAzQjdrd1FuYUF0MGpfMmE3b3ZiRkhSUl9CbGxOLUZWQy00b0JlWlFRSEdVSWc?oc=5",
+      "published": "Fri, 18 Dec 2026 09:26:01 GMT",
       "query": "Nvidia AI data center stock"
     },
     {
@@ -371,9 +371,9 @@
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
-      "title": "Berkshire Hathaway's Q3 2026 13F: What Was Bought, What Was Sold, And What Stayed Put - Hedge Fund Alpha",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTURTSkZKUHNzeXBzQ3UwZWtIYi1lM1hxV1h3Y2c5Q3lFMjcxUkdSVHlkZWpzRFJSckZPVVFkbGFYRUxOWVFMd3FVNk92bUI2ZFg3bEh6eDlOQUhkeWxJWXNNM1U4UWdWcUwzVDFySXA?oc=5",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "title": "Warren Buffett’s Top 10 Stock Picks: Latest 13F - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlZnQ3VMc05oamVKNEVyYzVoek5QUUNHODlJVjc2ekRvNk9ZZUdZYzNlMlZ3b2sxTERNRzlnLWVfUzhYQ0Y5Y2lCLWtYS3BFVmw5Tk5Nb3prQnhoVEJwbnJHOXc1N2FfNHIzZFNiTW53cldhRW1hdHRMdmtsekNlOVI1VUF5LTZjb043TC1jX2lWbHVvLUpZ?oc=5",
+      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
       "query": "Berkshire Hathaway 13F holdings"
     },
     {
@@ -395,21 +395,21 @@
       "query": "Canada TSX banks energy Shopify Cameco"
     },
     {
-      "title": "TSLA, MU, CRWV and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week (CORRECTED) - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTEFZQkJBUmRGZTlSWGFjY3FHYjFiNVEtTE55LXJpYl91SmZOTlFpVE5IXzFLaVBsWWRuTXFTWC1SVUlpNk0yZHJYVEFDNGstVFlFMnd2YmtLeWo5MEU3cGxQcEFjZEpxVVB2YVdneV9YSEdnZVl0QzJFMkhDbVZHVTJ0TDZBVm10blV0NUtEX1VZQkhpSlJKUjNLRTF3c3lJNFVib3otTHdJMnpZSTE1OHdLTFAtWG9vZ3RINDJyUGtYQ3FyX0JTTWF0c1BhNmc?oc=5",
-      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
-    },
-    {
-      "title": "MRNA, SPCX, MSTR and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkRjUTJDUTlTNGZfUVJQWUwyX1VfR1c5SXlSeWRSZVUtVXZoSElGVlNQSzhnWllLSGNQMF9pM0g2ZVB6TzB3MnJKaDlLSUU3Ql9nem5nVTk4V0hGanNsV0lPRzB3SXYwRHhMZGJxeG5PQzAtQk9QNzdLdVZ6VDRaUS1lRzVmQ2xIQVhMejE0Vk80dHhwSElqSU5wOHVpM2RNenJ4RnJ0SVdqUUo0cjNHdmJQQ1VLS3o4OEplM051Sy1BV2ZzQUhmRDFob1pLUkxfX1E?oc=5",
-      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "title": "GOOGL, UBER, RDDT, XMTR Stocks Top Wedbush's Internet Picks – AI Called 'Single Most Impactful Swing Factor' - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWRFS19RemtZaFlZN3dHYkJfX0toaFl5LTM5TEFsLUItQ2NhakY4TzE3VnNqRlVteF81RVV6a2drVXNlMkRxd3RVV0FKdkRRekFNVU9BeFc3ak1sdWlwaFlHcWpZLTBzMnhrMkZYd0hBZktqYV9JUkI5OHgwRzRWcXdsT3h5dWJQVjAyRGZzT3hJYjR0RjA4?oc=5",
+      "published": "Thu, 16 Jul 2026 07:00:00 GMT",
       "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
     },
     {
       "title": "NBIS, SMCI, CRWV and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - Benzinga",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNHVnaEZpOHprb3I4TEdXaFNBTWV2cE5qNU03Y1NKazBhUGx3eWhEVHo1cTNqb1hPUUNmRDJheTlPejFVa3p0ZEx5MS1CS2FaTllxMVM3YVZqRHF1ZEswd1BDVGkwUlNwTTZnZ1ZtVFZJZHpGYXNvTzE4ektWeUNIREhDTk95N1BnUVBLd2F4Vk43RDZFVktGZmZ1bjFIYTZhWVhFbDlpTG8tdnB6LUVXZTJPeXA4d2NucDRCWnZkb1lNSWlIeVM5UnNWWk1oVWw1T1E?oc=5",
       "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
+    },
+    {
+      "title": "TSLA, MU, CRWV and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week (CORRECTED) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTEFZQkJBUmRGZTlSWGFjY3FHYjFiNVEtTE55LXJpYl91SmZOTlFpVE5IXzFLaVBsWWRuTXFTWC1SVUlpNk0yZHJYVEFDNGstVFlFMnd2YmtLeWo5MEU3cGxQcEFjZEpxVVB2YVdneV9YSEdnZVl0QzJFMkhDbVZHVTJ0TDZBVm10blV0NUtEX1VZQkhpSlJKUjNLRTF3c3lJNFVib3otTHdJMnpZSTE1OHdLTFAtWG9vZ3RINDJyUGtYQ3FyX0JTTWF0c1BhNmc?oc=5",
+      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
       "query": "Reddit stocks WallStreetBets MU SNDK RDDT"
     }
   ],
@@ -419,12 +419,12 @@
       "name": "Micron Technology, Inc.",
       "price": 806.37,
       "changePercent": -6.22,
-      "marketCap": 915176947712,
+      "marketCap": 911726346240,
       "pe": 7.76,
       "eps": 103.97,
       "dividendYield": 0.07,
       "fiftyTwoWeekHigh": 1255.0,
-      "fiftyTwoWeekLow": 251.75
+      "fiftyTwoWeekLow": 268.29
     },
     {
       "ticker": "SNDK",
@@ -436,7 +436,7 @@
       "eps": 15.64,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 294.3,
-      "fiftyTwoWeekLow": 27.62
+      "fiftyTwoWeekLow": 28.32
     },
     {
       "ticker": "RDDT",
@@ -469,7 +469,7 @@
       "changePercent": 8.32,
       "marketCap": 11268471808,
       "pe": -18.53,
-      "eps": -2.12,
+      "eps": -2.3,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 133.86,
       "fiftyTwoWeekLow": 21.74
@@ -480,8 +480,8 @@
       "price": 12.27,
       "changePercent": 5.96,
       "marketCap": 3710290176,
-      "pe": -17.17,
-      "eps": -1.62,
+      "pe": -15.47,
+      "eps": -1.72,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 50.73,
       "fiftyTwoWeekLow": 10.12
@@ -493,7 +493,7 @@
       "changePercent": 3.74,
       "marketCap": 31097446400,
       "pe": -36.53,
-      "eps": -0.28,
+      "eps": -0.26,
       "dividendYield": 0.0,
       "fiftyTwoWeekHigh": 299.86,
       "fiftyTwoWeekLow": 73.52
